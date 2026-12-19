@@ -1,0 +1,15 @@
+[package]
+name = "matiz-ferramenta"
+description = "Gera o icone e empacota o instalador"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "matiz-ferramenta"
+path = "src/main.rs"
+
+[dependencies]
+matiz-nucleo.workspace = true
+windows-sys = { workspace = true, features = ["Win32_Foundation", "Win32_Security_Cryptography"] }

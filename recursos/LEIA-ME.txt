@@ -1,0 +1,56 @@
+﻿MATIZ - controle das luzes do computador
+
+COMO ABRIR
+  Pelo atalho "Matiz", ou pelo ícone do Matiz perto do relógio.
+
+O QUE HÁ NA PASTA
+  programa          O aplicativo, o serviço que controla as luzes e o desinstalador.
+                    Só administradores alteram, porque o serviço roda com acesso total ao sistema.
+  dados             Suas configurações (config.json) e os registros de funcionamento.
+  desenvolvimento   Código-fonte e ferramentas, se existir. O instalador não mexe nela.
+
+INICIAR COM O WINDOWS
+  Ligue ou desligue no Matiz, página Sistema, em "Iniciar com o Windows". Desligado, as luzes só
+  passam a obedecer ao Matiz quando você o abre.
+
+MODO DE JOGO
+  Em Sistema ou no menu do ícone. No Automático, as luzes gastam menos processador enquanto há um
+  jogo em tela cheia: ficam paradas na última cena e voltam a se mexer quando você sai.
+
+LUZES E TELA
+  Quando a tela apaga, as luzes apagam junto e voltam com ela. Liga e desliga na página Sistema, em
+  "Apagar junto com a tela".
+
+ATUALIZAÇÕES
+  O Matiz procura versões novas no GitHub ao ligar o PC e de hora em hora, nunca durante um jogo. Ao abrir
+  a janela, ele se atualiza; com ela aberta, uma seta verde avisa no alto. Cada versão é assinada, e o
+  Matiz recusa o que não tiver a assinatura. Para mudar ou desligar: Sistema > Atualizações.
+
+PROBLEMAS E PEDIDOS
+  Clique no inseto, no alto da janela. Nada é enviado sem você ver e confirmar.
+
+COR ANTES DO WINDOWS
+  É a cor que o dispositivo mostra sozinho, do botão de ligar até o Matiz assumir. Ela fica
+  gravada na memória permanente do próprio dispositivo, que aguenta um número limitado de
+  gravações. Por isso o Matiz só grava quando você clica em "Gravar no chip".
+
+LUZES DAS MEMÓRIAS RAM
+  Dependem do driver PawnIO, instalado à parte. Site oficial: https://pawnio.eu
+
+OUTROS PROGRAMAS DE LUZES
+  Use um de cada vez. Com o SignalRGB aberto, por exemplo, o Matiz espera para não disputar
+  as luzes com ele.
+
+REMOVER
+  Configurações do Windows > Aplicativos > Matiz > Desinstalar. Ele pergunta se você quer apagar
+  também as suas configurações.
+  Sem janela, em um Terminal de administrador:
+    C:\Matiz\programa\Desinstalar.exe --desinstalar                 (apaga as configurações)
+    C:\Matiz\programa\Desinstalar.exe --desinstalar --manter-dados
+
+LICENÇAS
+  O Matiz é um programa livre, sob a GNU GPL versão 3 ou posterior, sem nenhuma garantia. O texto está em
+  programa\licencas\Matiz-GPL-3.txt.
+  Estão na pasta programa\licencas. Os módulos SmbusPIIX4.bin e SmbusI801.bin são do projeto
+  PawnIO.Modules (LGPL 2.1), sem alterações. Código-fonte:
+  https://github.com/namazso/PawnIO.Modules

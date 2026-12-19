@@ -1,0 +1,50 @@
+name: Pedir suporte a um dispositivo
+description: O Matiz não encontrou ou ainda não controla uma peça sua
+labels: [dispositivo]
+body:
+  - type: markdown
+    attributes:
+      value: "Esta página é pública. O relatório do Matiz é feito para não ter nome de usuário, número de série nem endereço de rede, mas leia antes de enviar."
+  - type: input
+    id: modelo
+    attributes:
+      label: Marca e modelo exatos
+      placeholder: Como está na caixa ou na etiqueta
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: O que é?
+      options: [Placa-mãe, Memória RAM, Placa de vídeo, Teclado, Mouse, Headset, Controladora de fans ou fitas, Water cooler, Outro]
+    validations:
+      required: true
+  - type: input
+    id: programa
+    attributes:
+      label: Qual programa controla as luzes hoje?
+      placeholder: Programa do fabricante, OpenRGB, SignalRGB, nenhum
+  - type: checkboxes
+    id: teste
+    attributes:
+      label: Ajuda
+      options:
+        - label: Posso testar uma versão experimental no meu PC, sabendo que há risco
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Matiz
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+  - type: textarea
+    id: relatorio
+    attributes:
+      label: Relatório do Matiz
+      description: O Matiz já copiou o texto. Clique aqui e aperte Ctrl+V.
+      render: text
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+name: Relatar um problema
+description: Algo no Matiz não funcionou como deveria
+labels: [problema]
+body:
+  - type: markdown
+    attributes:
+      value: "Esta página é pública. O relatório do Matiz é feito para não ter nome de usuário, número de série nem endereço de rede, mas leia antes de enviar."
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: O que você fez, o que esperava e o que viu. Se for sobre luzes, diga em qual peça.
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Matiz
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+  - type: textarea
+    id: relatorio
+    attributes:
+      label: Relatório do Matiz
+      description: O Matiz já copiou o texto. Clique aqui e aperte Ctrl+V.
+      render: text

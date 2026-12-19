@@ -1,0 +1,13 @@
+/target
+/compilacao
+/entrega
+/ferramentas
+/capturas
+*.log
+*.exe
+*.zip
+config.json
+/chave
+*.dpapi
+*.pfx
+*.cofre
