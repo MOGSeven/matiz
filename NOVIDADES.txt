@@ -1,3 +1,2 @@
-Primeira versão pública do Matiz.
-Atualizações automáticas, assinadas e conferidas antes de instalar.
-Botão para relatar problemas e pedir suporte a dispositivos.
+Primeira atualização entregue pelo próprio Matiz, sem baixar o instalador à mão.
+A cópia de segurança da chave do projeto ficou mais protegida.

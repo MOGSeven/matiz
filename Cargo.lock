@@ -1339,7 +1339,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "matiz-app"
-version = "1.5.0"
+version = "1.5.1"
 dependencies = [
  "eframe",
  "matiz-nucleo",
@@ -1348,7 +1348,7 @@ dependencies = [
 
 [[package]]
 name = "matiz-ferramenta"
-version = "1.5.0"
+version = "1.5.1"
 dependencies = [
  "matiz-nucleo",
  "windows-sys 0.61.2",
@@ -1356,7 +1356,7 @@ dependencies = [
 
 [[package]]
 name = "matiz-hardware"
-version = "1.5.0"
+version = "1.5.1"
 dependencies = [
  "matiz-nucleo",
  "windows-sys 0.61.2",
@@ -1364,7 +1364,7 @@ dependencies = [
 
 [[package]]
 name = "matiz-instalador"
-version = "1.5.0"
+version = "1.5.1"
 dependencies = [
  "eframe",
  "windows-sys 0.61.2",
@@ -1372,7 +1372,7 @@ dependencies = [
 
 [[package]]
 name = "matiz-nucleo"
-version = "1.5.0"
+version = "1.5.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -1380,7 +1380,7 @@ dependencies = [
 
 [[package]]
 name = "matiz-servico"
-version = "1.5.0"
+version = "1.5.1"
 dependencies = [
  "matiz-hardware",
  "matiz-nucleo",
